@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Марина Чайка — ИИ-помощники, боты и сайты для малого бизнеса</title>
-<meta name="description" content="ИИ-помощники, боты записи, сайты и веб-приложения для малого бизнеса. Цена и состав работ фиксируются до старта, демо на каждом этапе. Лично веду проект от задачи до запуска.">
+<title>Марина Чайка — Боты, сайты и веб-приложения для малого бизнеса</title>
+<meta name="description" content="Боты записи, сайты и веб-приложения для малого бизнеса. Цена и состав работ фиксируются до старта, демо на каждом этапе. Лично веду проект от задачи до запуска.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta name="theme-color" content="#FBF7F1">
-<meta property="og:type" content="website"><meta property="og:title" content="Марина Чайка — ИИ-помощники, боты и сайты для малого бизнеса">
-<meta property="og:image" content="https://chaika-bot.ru/assets/og.png"><meta property="og:url" content="https://chaika-bot.ru/">
+<meta property="og:type" content="website"><meta property="og:title" content="Марина Чайка — Боты, сайты и веб-приложения для малого бизнеса">
+<meta property="og:image" content="https://chaika-bot.ru/assets/og-services-20261209.png"><meta property="og:url" content="https://chaika-bot.ru/">
 <meta name="twitter:card" content="summary_large_image">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script>
@@ -247,7 +247,7 @@ async function sendWebsiteRequest(data) {
   .trust-line::before{content:"●";color:var(--success);font-size:10px;}
 
   /* ---------- stats / counters ---------- */
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
   @media (max-width:820px){.stats{grid-template-columns:repeat(2,1fr);}}
   .stat{text-align:center;padding:26px 12px;background:var(--surface);border:1px solid var(--border);border-radius:14px;}
   .stat-value{font-family:var(--font-head);font-size:clamp(28px,4vw,38px);font-weight:700;font-variant-numeric:tabular-nums;
@@ -295,6 +295,7 @@ async function sendWebsiteRequest(data) {
   @media (max-width:700px){.case-card{grid-template-columns:1fr;}}
   .case-status{font-family:var(--font-mono);font-size:13px;color:var(--success-text);border:1px solid rgba(61,220,151,.5);background:rgba(61,220,151,.08);padding:4px 10px;border-radius:20px;display:inline-block;margin-bottom:14px;}
   .case-status--development{color:var(--text-dim);border-color:var(--border-strong);background:var(--surface-2);}
+  .case-card > *{min-width:0;}
   .case-card h3{font-size:22px;margin-bottom:10px;}
   .case-card p{color:var(--text-dim);margin:0 0 6px;}
 
@@ -327,7 +328,7 @@ async function sendWebsiteRequest(data) {
   .trust-item p{margin:0;color:var(--text-dim);font-size:14.5px;}
 
   /* ---------- pricing ---------- */
-  .pricing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+  .pricing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
   @media (max-width:820px){.pricing{grid-template-columns:1fr;}}
   .price-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .3s;}
   .price-card:hover{transform:translateY(-6px);border-color:var(--border-strong);box-shadow:var(--shadow);}
@@ -482,8 +483,8 @@ async function sendWebsiteRequest(data) {
     <div class="wrap hero-inner">
       <div class="hero-copy">
         <div class="eyebrow">Марина Чайка · автоматизирую рутину малого бизнеса</div>
-        <h1 id="hero-title">Боты, ИИ-помощники<br>и <span class="h1-accent">сайты под ключ</span></h1>
-        <p class="sub">Клиенты записываются и получают ответы сами, а вы занимаетесь делом. Один человек ведёт проект от задачи до запуска: без посредников, с фиксированной ценой и демо на каждом этапе.</p>
+        <h1 id="hero-title">Боты и <span class="h1-accent">сайты под ключ</span></h1>
+        <p class="sub">Клиенты выбирают время и оставляют заявки сами, а вы занимаетесь делом. Один человек ведёт проект от задачи до запуска: без посредников, с фиксированной ценой и демо на каждом этапе.</p>
         <div class="hero-review-offer"><strong>Один исполнитель — вся ответственность за результат.</strong><p>Говорю на языке бизнеса, а не терминов.</p></div>
         <ul class="hero-facts" aria-label="Условия работы"><li>Цена фиксируется до старта</li><li>Демо на каждом этапе</li><li>Проверка до запуска</li></ul>
         <div class="hero-cta">
@@ -508,7 +509,7 @@ async function sendWebsiteRequest(data) {
       </figure>
       <aside class="hero-services" aria-labelledby="hero-services-title">
         <h2 id="hero-services-title">Что могу сделать</h2>
-        <ul><li><a href="#pricing"><span class="hs-name">Бот записи клиентов</span><span class="hs-desc">Выбор времени, подтверждения, уведомления</span><span class="hs-price">11 990 ₽</span><span class="hs-time">3–5 рабочих дней</span></a></li><li><a href="#pricing"><span class="hs-name">ИИ-помощник</span><span class="hs-desc">Отвечает клиентам по вашим материалам</span><span class="hs-price">19 990 ₽</span><span class="hs-time">5–7 рабочих дней</span></a></li><li><a href="#pricing"><span class="hs-name">Сайт / лендинг</span><span class="hs-desc">Страница под услугу с формой заявки</span><span class="hs-price">11 990 ₽</span><span class="hs-time">2–4 рабочих дня</span></a></li><li><a href="#pricing"><span class="hs-name">Веб-приложение</span><span class="hs-desc">Запись, заявки или учёт в браузере</span><span class="hs-price">39 990 ₽</span><span class="hs-time">10–14 рабочих дней</span></a></li></ul>
+        <ul><li><a href="#pricing"><span class="hs-name">Бот записи клиентов</span><span class="hs-desc">Выбор времени, подтверждения, уведомления</span><span class="hs-price">11 990 ₽</span><span class="hs-time">3–5 рабочих дней</span></a></li><li><a href="#pricing"><span class="hs-name">Сайт / лендинг</span><span class="hs-desc">Страница под услугу с формой заявки</span><span class="hs-price">11 990 ₽</span><span class="hs-time">2–4 рабочих дня</span></a></li><li><a href="#pricing"><span class="hs-name">Веб-приложение</span><span class="hs-desc">Запись, заявки или учёт в браузере</span><span class="hs-price">39 990 ₽</span><span class="hs-time">10–14 рабочих дней</span></a></li></ul>
         <a href="#pricing" class="hs-all">Все цены и сроки →</a>
         <a href="https://t.me/MChaika_bot" target="_blank" rel="noopener" class="hs-all web-only">Открыть в Telegram →</a>
       </aside>
@@ -520,7 +521,7 @@ async function sendWebsiteRequest(data) {
       <div class="review-copy">
         <div class="eyebrow">Ваш первый шаг</div>
         <h2 id="review-title">Какую задачу<br>решим первой?</h2>
-        <p>Ответьте на три вопроса о бизнесе. Предложу подходящий формат — ИИ-помощник, бот записи, сайт или веб-приложение, — объясню, какие материалы нужны и где потребуется участие человека.</p>
+        <p>Ответьте на три вопроса о бизнесе. Предложу подходящий формат — бот записи, сайт или веб-приложение, — объясню, какие материалы нужны и где потребуется участие человека.</p>
         <p>После разбора можно обсудить реализацию: объём работ, стоимость и сроки. Решение остаётся за вами.</p>
         <div class="trust-line">Разбор бесплатный. Отвечаю лично.</div>
       </div>
@@ -537,10 +538,8 @@ async function sendWebsiteRequest(data) {
         <fieldset data-quiz-step="1" hidden>
           <legend>Что хотите улучшить в первую очередь?</legend>
           <label class="quiz-choice"><input type="radio" name="goal" value="Принимать записи и заявки клиентов">Принимать записи и заявки клиентов</label>
-          <label class="quiz-choice"><input type="radio" name="goal" value="Отвечать на частые вопросы клиентов">Отвечать на частые вопросы клиентов</label>
           <label class="quiz-choice"><input type="radio" name="goal" value="Сделать сайт или страницу под услугу">Сделать сайт или страницу под услугу</label>
-          <label class="quiz-choice"><input type="radio" name="goal" value="Помогать с текстами и сообщениями">Помогать с текстами и сообщениями</label>
-          <label class="quiz-choice"><input type="radio" name="goal" value="Собирать и разбирать информацию">Собирать и разбирать информацию</label>
+          <label class="quiz-choice"><input type="radio" name="goal" value="Вести учёт записей и заявок">Вести учёт записей и заявок</label>
           <label class="quiz-choice"><input type="radio" name="goal" value="Понять, с чего начать">Понять, с чего начать</label>
         </fieldset>
         <fieldset data-quiz-step="2" hidden>
@@ -574,7 +573,7 @@ async function sendWebsiteRequest(data) {
       <div class="section-head reveal">
         <div class="eyebrow" style="justify-content:center;">Обо мне</div>
         <h2>Веду проект сама: от задачи до запуска</h2>
-        <p>Я Марина Чайка. Разрабатываю ИИ-помощников и цифровые инструменты для малого бизнеса. Лично разбираюсь в задаче, собираю прототип и довожу проект до запуска.</p>
+        <p>Я Марина Чайка. Разрабатываю ботов, сайты и веб-приложения для малого бизнеса. Лично разбираюсь в задаче, собираю прототип и довожу проект до запуска.</p>
       </div>
       <div class="trust-grid reveal">
         <div class="trust-item"><div class="ico">⏱</div><div><h4>Быстрый ответ</h4><p>Отвечаю лично, обычно в течение часа — не жду смены менеджера или очереди в поддержке.</p></div></div>
@@ -593,7 +592,7 @@ async function sendWebsiteRequest(data) {
         <div class="stat"><div class="stat-value" data-count="4" data-suffix=" дня">0</div><div class="stat-label">базовый лендинг: 2–4 рабочих дня</div></div>
         <div class="stat"><div class="stat-value" data-count="1" data-suffix="">0</div><div class="stat-label">человек ведёт весь проект</div></div>
         <div class="stat"><div class="stat-value" data-count="1" data-suffix=" час">0</div><div class="stat-label">обычное время ответа</div></div>
-        <div class="stat"><div class="stat-value" data-count="24" data-suffix="/7">0</div><div class="stat-label">доступность ИИ-агента</div></div>
+
       </div>
     </div>
   </section>
@@ -601,14 +600,14 @@ async function sendWebsiteRequest(data) {
   <section id="services">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow" style="justify-content:center;">Задачи для ИИ-помощника</div>
-        <h2>ИИ-помощник берёт на себя типовые вопросы клиентов</h2>
-        <p>Начнём с одного понятного сценария. Помощник работает с вашими материалами, а важные решения остаются за вами.</p>
+        <div class="eyebrow" style="justify-content:center;">Что можно автоматизировать</div>
+        <h2>Запись, заявки и учёт — без ручной рутины</h2>
+        <p>Выберем одну задачу и согласуем, как будет работать решение.</p>
       </div>
       <div class="bento">
-        <article class="card"><h3>Ответы клиентам</h3><p>Помощник объясняет услуги и условия по вашим материалам. Неизвестные вопросы передаёт вам — этот сценарий проверяем отдельно.</p><span class="tag">Каталог услуг и частые вопросы</span></article>
-        <article class="card"><h3>Работа с текстами</h3><p>Черновики сообщений, описания услуг и идеи публикаций в Telegram. Вы проверяете результат перед отправкой или публикацией.</p><span class="tag">Ваш тон и ваши примеры</span></article>
-        <article class="card"><h3>Информация без долгого поиска</h3><p>Сбор и краткое изложение текстовых материалов. Для учёта, записи и отчётности могу добавить бота или веб-приложение.</p><span class="tag">Сценарий под ваш процесс</span></article>
+        <article class="card"><h3>Запись клиентов</h3><p>Клиент выбирает услугу и свободное время в боте. Подтверждения и напоминания приходят автоматически.</p><span class="tag">Бот записи</span></article>
+        <article class="card"><h3>Заявки с сайта</h3><p>Услуги, цены и примеры работ на одной странице. Посетитель оставляет заявку, а вы получаете её в Telegram.</p><span class="tag">Сайт или лендинг</span></article>
+        <article class="card"><h3>Учёт в браузере</h3><p>Записи, заявки или отчёты в одном интерфейсе. Состав экранов и функций согласуем под вашу задачу.</p><span class="tag">Веб-приложение</span></article>
       </div>
     </div>
   </section>
@@ -664,24 +663,7 @@ async function sendWebsiteRequest(data) {
             <figcaption>Услуги, цены и длительность визита <span aria-hidden="true">↗</span></figcaption>
           </figure>
         </div>
-        <div class="case-card reveal case-card--telegram">
-          <div>
-            <span class="case-status">✓ готово и работает</span>
-            <h3>«Мой ИИ помощник» — нейросети в Telegram</h3>
-            <p>Задача: собрать несколько нейросетей в одном привычном интерфейсе, чтобы задавать вопросы без переключения между сервисами.</p>
-            <p>ИИ-помощник в Telegram: помогает составлять и редактировать тексты, придумывать идеи, объяснять сложные темы и разбирать текст, который вы присылаете. Можно выбрать одну из четырёх нейросетей.</p>
-            <p>Выбор модели и начало разговора — прямо в чате. На экране выше показан интерфейс работающего бота.</p>
 
-          </div>
-          <a href="https://t.me/chajjka" class="btn btn-ghost" target="_blank" rel="noopener" style="white-space:nowrap;">Обсудить в Telegram</a>
-          <figure class="telegram-preview">
-            <div class="preview-label">Мой ИИ помощник в Telegram</div>
-            <a class="telegram-screen" href="assets/ai-assistant/telegram-20261116.jpg" target="_blank" rel="noopener" aria-label="Открыть полный скриншот ИИ-помощника">
-              <img src="assets/ai-assistant/telegram-20261116.jpg" alt="Мой ИИ помощник в Telegram: приветствие бота и список команд" width="738" height="1280" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Приветствие бота и команды <span aria-hidden="true">↗</span></figcaption>
-          </figure>
-        </div>
         <div class="case-card reveal case-card--telegram">
           <div>
             <span class="case-status case-status--development">Демо</span>
@@ -758,17 +740,7 @@ async function sendWebsiteRequest(data) {
           </ul>
           <a href="#contact" data-service="Бот для записи клиентов" class="btn btn-primary btn-block">Рассчитать бота</a>
         </div>
-        <div class="price-card">
-          <h3>ИИ-помощник для бизнеса</h3>
-          <div class="price-value">19 990 ₽</div>
-          <div class="price-time">срок: 5–7 рабочих дней</div>
-          <ul class="price-list">
-            <li>Telegram-бот для ответов на вопросы</li>
-            <li>Настройка по вашим услугам и материалам</li>
-            <li>Проверка ответов на типичных вопросах</li>
-          </ul>
-          <a href="#contact" data-service="ИИ-помощник для бизнеса" class="btn btn-ghost btn-block">Получить расчёт</a>
-        </div>
+
         <div class="price-card">
           <h3>Сайт / лендинг</h3>
           <div class="price-value">11 990 ₽</div>
@@ -794,15 +766,15 @@ async function sendWebsiteRequest(data) {
           <a href="#contact" data-service="Веб-приложение для бизнеса" class="btn btn-ghost btn-block">Получить расчёт</a>
         </div>
 
-        
+
       </div>
-      <p class="price-note">Цены фиксированные, указаны для базового объёма. Состав работ фиксируем в смете до старта. Домен, хостинг, платные сервисы и использование нейросети оплачиваются отдельно.</p>
+      <p class="price-note">Цены фиксированные, указаны для базового объёма. Состав работ фиксируем в смете до старта. Домен, хостинг, платные сервисы оплачиваются отдельно.</p>
       <p class="price-note">Сроки включают тестирование и запуск и отсчитываются после согласования задачи и получения материалов. Дополнительные задачи, интеграции и дальнейшая поддержка — по договорённости.</p>
       <p class="price-note">Оплата в два этапа: 50% предоплата после согласования сметы и 50% после финального демо, до передачи результата. После сдачи — 14 дней бесплатных исправлений и мелких правок, дальше поддержка отдельно. Подробные условия, приёмка и возврат предоплаты — в <a href="offer.html">публичной оферте</a>.</p>
     </div>
   </section>
 
-  <section id="offer"><div class="wrap"><div class="launch-offer"><div><h2>Сначала проверим<br>идею на ваших задачах.</h2><p>До полноценного запуска согласуем сценарий и материалы. На демо посмотрим, где помощник полезен, а где должен подключиться человек.</p></div><div class="offer-action"><p>Один процесс, понятный результат и согласованная смета.</p><a href="#review" class="btn btn-primary">Начать с разбора</a></div></div></div></section>
+  <section id="offer"><div class="wrap"><div class="launch-offer"><div><h2>Сначала проверим<br>идею на ваших задачах.</h2><p>До полноценного запуска согласуем задачу и материалы. На демо проверим путь клиента: от выбора услуги до записи или заявки.</p></div><div class="offer-action"><p>Один процесс, понятный результат и согласованная смета.</p><a href="#review" class="btn btn-primary">Начать с разбора</a></div></div></div></section>
 
   <section id="contact">
     <div class="wrap">
@@ -870,14 +842,13 @@ async function sendWebsiteRequest(data) {
             <p><strong>Сайт / лендинг — 11 990 ₽.</strong> Одна посадочная страница, дизайн, адаптация под телефон, форма заявки и запуск.</p>
             <p><strong>Веб-приложение для бизнеса — 39 990 ₽.</strong> Первая рабочая версия для одной главной задачи: записи клиентов, сбора заявок или учёта. Данные сохраняются, а вы управляете ими через простой кабинет в браузере. Проверка работы и запуск входят в стоимость. Дополнительные возможности можно добавить позже.</p>
             <p><strong>Бот для записи клиентов — 11 990 ₽.</strong> Настройка бота «Запись онлайн» под одного мастера или небольшую студию: услуги и цены, выбор времени, подтверждения и уведомления. Несколько мастеров, онлайн-оплата и дополнительные интеграции рассчитываются отдельно. Состав функций фиксируем до начала работы.</p>
-            <p><strong>ИИ-помощник — 19 990 ₽.</strong> Telegram-бот для ответов на вопросы, настройка по вашим материалам и проверка ответов.</p>
             <p>Это фиксированные цены для базового объёма. Состав работ фиксируем в смете до начала разработки; работы сверх базового объёма рассчитываются отдельно.</p>
           </div>
         </div>
-        <div class="faq-item"><button class="faq-q">Что делать, если ИИ не знает ответа?<span class="plus" aria-hidden="true">+</span></button><div class="faq-a"><p>Согласуем границы ответов и передачу вопроса человеку. Проверим типичные вопросы, ошибки и отсутствие информации на демо до запуска.</p></div></div>
+
         <div class="faq-item">
           <button class="faq-q">Какие расходы оплачиваются отдельно?<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>Домен, хостинг, платные сервисы и использование нейросети оплачиваются отдельно по тарифам провайдеров. Дополнительные экраны, сложные роли, платежи и интеграции оцениваем в смете. Дальнейшая поддержка — по договорённости.</p></div>
+          <div class="faq-a"><p>Домен, хостинг, платные сервисы оплачиваются отдельно по тарифам провайдеров. Дополнительные экраны, сложные роли, платежи и интеграции оцениваем в смете. Дальнейшая поддержка — по договорённости.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q">А если у меня нет технического задания?<span class="plus" aria-hidden="true">+</span></button>
@@ -889,7 +860,7 @@ async function sendWebsiteRequest(data) {
         </div>
         <div class="faq-item">
           <button class="faq-q">Сколько времени занимает разработка?<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>Лендинг — ориентировочно 2–4 рабочих дня, бот записи — 3–5, базовый ИИ-помощник — 5–7, первая рабочая версия веб-приложения для одной главной задачи — 10–14. Срок зависит от сценария и интеграций. Тестирование и запуск входят в эти сроки; начинаем после согласования задачи и получения материалов. Точный график зафиксируем в смете.</p></div>
+          <div class="faq-a"><p>Лендинг — ориентировочно 2–4 рабочих дня, бот записи — 3–5, первая рабочая версия веб-приложения для одной главной задачи — 10–14. Срок зависит от сценария и интеграций. Тестирование и запуск входят в эти сроки; начинаем после согласования задачи и получения материалов. Точный график зафиксируем в смете.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q">Работаете ли с небольшим бюджетом?<span class="plus" aria-hidden="true">+</span></button>
@@ -919,7 +890,7 @@ async function sendWebsiteRequest(data) {
     <span>
       <a href="https://t.me/MChaika_bot" target="_blank" rel="noopener" class="web-only">Бот в Telegram</a><span class="web-only"> · </span>
       <a href="https://t.me/chajjka" target="_blank" rel="noopener">Telegram</a> ·
-      
+
       <a href="https://max.ru/u/f9LHodD0cOKe5VcnMMFVwcWTzk5WNKWvjQKJYUhw7-dAWXwwfCzy88hJlxM" target="_blank" rel="noopener">MAX</a> ·
       <a href="mailto:nexo18@yandex.ru">nexo18@yandex.ru</a>
     </span>
