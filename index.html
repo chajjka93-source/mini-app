@@ -364,6 +364,10 @@ async function sendWebsiteRequest(data) {
   }
   input:focus,textarea:focus{outline:none;border-color:var(--accent2);box-shadow:0 0 0 3px rgba(0,217,255,.15);}
   input.err,textarea.err{border-color:var(--danger);}
+  .consent-row{display:flex;align-items:flex-start;gap:12px;margin-top:6px;}
+  .consent-row input[type=checkbox]{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--accent,#6b4eff);cursor:pointer;}
+  .consent-row label{font-size:15px;line-height:1.45;color:var(--text-dim);cursor:pointer;}
+  .consent-row label a{color:inherit;text-decoration:underline;}
   .field-err{font-size:13.5px;color:var(--danger);margin-top:6px;min-height:16px;}
   .submit-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px;}
   .form-status{font-size:14px;font-family:var(--font-mono);}
@@ -802,11 +806,18 @@ async function sendWebsiteRequest(data) {
             <textarea maxlength="2500" id="f-msg" aria-describedby="f-msg-error" name="message" rows="4" placeholder="Чем занимаетесь? Что хотите улучшить? Есть ли ориентир по бюджету?" required minlength="5"></textarea>
             <div class="field-err" id="f-msg-error" data-for="f-msg"></div>
           </div>
+          <div>
+            <div class="consent-row">
+              <input type="checkbox" id="f-consent" name="consent" aria-describedby="f-consent-error" required>
+              <label for="f-consent">Я даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>, ознакомился(-лась) с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a> и принимаю условия <a href="offer.html" target="_blank" rel="noopener">оферты</a>.</label>
+            </div>
+            <div class="field-err" id="f-consent-error" data-for="f-consent"></div>
+          </div>
           <div class="submit-row">
             <button type="submit" class="btn btn-primary" id="submitBtn">Отправить заявку</button>
             <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
           </div>
-          <p id="leadPrivacyNote" style="margin:0;font-size:13.5px;color:var(--text-dim);">При нажатии «Отправить заявку» данные будут отправлены Марине через Telegram-бота. Подробнее — в <a href="privacy.html">политике конфиденциальности</a> и <a href="consent.html">согласии на обработку данных</a>. Условия работы — в <a href="offer.html">оферте</a>.</p>
+          <p id="leadPrivacyNote" style="margin:0;font-size:13.5px;color:var(--text-dim);">Данные из формы будут отправлены Марине через Telegram-бота.</p>
         </form>
 
         <div class="success-panel" id="successPanel" hidden>
@@ -883,7 +894,7 @@ async function sendWebsiteRequest(data) {
 
 <footer>
   <div class="wrap footer-row">
-    <span>© 2026 Марина Чайка</span>
+    <span>© 2026 Марина Чайка · ИНН 550500299440 · плательщик НПД (самозанятая)</span>
     <a href="privacy.html">Политика конфиденциальности</a>
     <a href="consent.html">Согласие на обработку данных</a>
     <a href="offer.html">Оферта</a>
@@ -1091,13 +1102,17 @@ async function sendWebsiteRequest(data) {
     input.addEventListener('blur', function(){ validateField(input); });
   });
 
+  document.getElementById('f-consent').addEventListener('change', function(){ setError(this, ''); });
+
   form.addEventListener('submit', async function(e){
     if(submitBtn.disabled){ e.preventDefault(); return; }
     e.preventDefault();
     var nameInput = document.getElementById('f-name');
     var emailInput = document.getElementById('f-email');
     var msgInput = document.getElementById('f-msg');
+    var consentInput = document.getElementById('f-consent');
     var valid = [nameInput, emailInput, msgInput].map(validateField).every(Boolean);
+    if(!consentInput.checked){ setError(consentInput, 'Поставьте галочку, чтобы отправить заявку'); valid = false; }
     if(!valid){ form.querySelector('.err').focus(); return; }
 
     submitBtn.disabled = true; submitBtn.textContent = 'Отправляем…';
@@ -1114,7 +1129,7 @@ async function sendWebsiteRequest(data) {
   resetFormBtn.addEventListener('click', function(){
     form.reset();
     statusEl.textContent = '';
-    ['f-name','f-email','f-msg'].forEach(function(id){ setError(document.getElementById(id), ''); });
+    ['f-name','f-email','f-msg','f-consent'].forEach(function(id){ setError(document.getElementById(id), ''); });
     successPanel.hidden = true; successPanel.classList.remove('show');
     form.hidden = false; document.getElementById('f-name').focus();
   });
