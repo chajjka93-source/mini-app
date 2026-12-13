@@ -557,6 +557,10 @@ async function sendWebsiteRequest(data) {
           <label for="reviewContact">Ваш Telegram, телефон или email для ответа</label>
           <input id="reviewContact" type="text" maxlength="200" placeholder="Например, @username или email">
         </fieldset>
+        <div class="consent-row" id="quizConsentRow" hidden>
+          <input type="checkbox" id="reviewConsent" required>
+          <label for="reviewConsent">Я даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a> и ознакомился(-лась) с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a>.</label>
+        </div>
         <p id="quizError" class="quiz-error" role="alert"></p>
         <div class="quiz-actions"><button type="button" id="quizBack" class="btn btn-ghost" hidden>Назад</button><button type="submit" id="quizNext" class="btn btn-primary">Далее →</button></div>
         <p class="quiz-note" id="quizPrivacyNote">При нажатии «Отправить» запрос будет отправлен Марине через Telegram-бота. <a href="privacy.html">Политика конфиденциальности</a></p>
@@ -1152,6 +1156,7 @@ async function sendWebsiteRequest(data) {
       ? 'Отправить запрос →'
       : 'Далее →';
     error.textContent = '';
+    document.getElementById('quizConsentRow').hidden = current !== 2;
     if(focus) steps[current].querySelector('input').focus();
   }
   form.addEventListener('submit', async function(event){
@@ -1173,6 +1178,7 @@ async function sendWebsiteRequest(data) {
     }
     var contact = document.getElementById('reviewContact');
     if(!contact.value.trim()){ error.textContent = 'Укажите контакт для ответа.'; contact.focus(); return; }
+    if(!document.getElementById('reviewConsent').checked){ error.textContent = 'Поставьте галочку согласия, чтобы отправить запрос.'; document.getElementById('reviewConsent').focus(); return; }
     var reviewData = {
       contact: contact.value.trim(),
       type: 'review',
