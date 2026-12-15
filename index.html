@@ -804,6 +804,14 @@ async function sendWebsiteRequest(data) {
             <div class="field-err" id="f-email-error" data-for="f-email"></div>
           </div>
           <div>
+            <label for="f-contact">Telegram или телефон <span style="opacity:.6">(необязательно)</span></label>
+            <input type="text" autocomplete="off" maxlength="100" id="f-contact" name="contact" placeholder="@username или +7…">
+          </div>
+          <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+            <label for="f-site">Не заполняйте это поле</label>
+            <input type="text" id="f-site" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <div>
             <label for="f-msg">Сообщение</label>
             <textarea maxlength="2500" id="f-msg" aria-describedby="f-msg-error" name="message" rows="4" placeholder="Чем занимаетесь? Что хотите улучшить? Есть ли ориентир по бюджету?" required minlength="5"></textarea>
             <div class="field-err" id="f-msg-error" data-for="f-msg"></div>
@@ -1120,7 +1128,9 @@ async function sendWebsiteRequest(data) {
     submitBtn.disabled = true; submitBtn.textContent = 'Отправляем…';
     statusEl.textContent = '';
     try {
-      await sendWebsiteRequest({ type: 'lead', name: nameInput.value.trim(), email: emailInput.value.trim(), message: msgInput.value.trim() });
+      var trap = document.getElementById('f-site').value.trim();
+      var contact = document.getElementById('f-contact').value.trim();
+      if(!trap){ await sendWebsiteRequest({ type: 'lead', name: nameInput.value.trim(), email: emailInput.value.trim(), contact: contact, message: msgInput.value.trim() }); }
       form.hidden = true;
       successPanel.hidden = false; successPanel.classList.add('show');
       document.getElementById('lead-success-title').focus();
